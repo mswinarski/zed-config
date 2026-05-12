@@ -1,0 +1,88 @@
+// cmd-1 → project panel (edit layout)   — built into JetBrains base keymap
+// cmd-2 → agent panel  (agent layout)   — added in keymap.json
+// cmd-0 → git panel                     — built into JetBrains base keymap
+// alt-f12 → terminal                    — built into JetBrains base keymap
+{
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  },
+  "base_keymap": "JetBrains",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "cursor_shape": "bar",
+  "colorize_brackets": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware"
+  },
+  "inlay_hints": {
+    "enabled": true,
+    "show_type_hints": true,
+    "show_parameter_hints": true
+  },
+  "format_on_save": "on",
+  "ensure_final_newline_on_save": true,
+  "remove_trailing_whitespace_on_save": true,
+  "soft_wrap": "editor_width",
+  "centered_layout": {
+    "left_padding": 0.0,
+    "right_padding": 0.0
+  },
+  "git": {
+    "inline_blame": {
+      "enabled": true,
+      "delay_ms": 600
+    }
+  },
+  "project_panel": {
+    "dock": "left",
+    "button": true,
+    "file_icons": true,
+    "folder_icons": true,
+    "git_status": true,
+    "auto_reveal_entries": true,
+    "indent_guides": { "show": "always" }
+  },
+  "agent": {
+    "version": "2",
+    "dock": "left",
+    "sidebar_side": "left",
+    "default_width": 800,
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "right",
+    "file_icons": true,
+    "tree_view": true
+  },
+  "outline_panel": {
+    "dock": "right",
+    "button": true
+  },
+  "collaboration_panel": {
+    "dock": "right",
+    "button": false
+  },
+  "terminal": {
+    "working_directory": "current_project_directory"
+  },
+  "agent_servers": {
+    "cursor": { "type": "registry" },
+    "claude-acp": { "type": "registry" }
+  },
+  "telemetry": {
+    "diagnostics": false,
+    "metrics": false
+  },
+  "file_scan_exclusions": [
+    "**/.git",
+    "**/.DS_Store",
+    "**/node_modules",
+    "**/dist",
+    "**/.next",
+    "**/__pycache__"
+  ]
+}

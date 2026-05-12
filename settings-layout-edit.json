@@ -1,0 +1,44 @@
+// Edit Layout
+// Left dock:   project panel + git panel (tabbed)
+// Center:      editor
+// Right dock:  outline panel
+// Bottom dock: terminal
+{
+  "project_panel": {
+    "dock": "left",
+    "button": true,
+    "indent_guides": { "show": "always" },
+    "git_status": true
+  },
+  "outline_panel": {
+    "dock": "right",
+    "button": true
+  },
+  "collaboration_panel": {
+    "dock": "right",
+    "button": false
+  },
+  "git_panel": {
+    "dock": "left",
+    "file_icons": true,
+    "tree_view": true
+  },
+  "agent": {
+    "dock": "right",
+    "sidebar_side": "left",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "agent_servers": {
+    "cursor": { "type": "registry" },
+    "claude-acp": { "type": "registry" }
+  },
+  "base_keymap": "JetBrains",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  }
+}

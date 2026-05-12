@@ -1,0 +1,22 @@
+[
+  {
+    "context": "Workspace",
+    "bindings": {
+      // cmd-1 is already project_panel::ToggleFocus in JetBrains base keymap
+      // cmd-2 → agent panel (mirrors the JetBrains alt-2 pattern)
+      "cmd-2": "assistant::ToggleFocus",
+
+      // Panel shortcuts
+      "alt-a": "assistant::ToggleFocus",
+      "alt-g": "git_panel::ToggleFocus",
+      "alt-t": "terminal_panel::ToggleFocus"
+    }
+  },
+  {
+    "context": "Pane",
+    "bindings": {
+      // Override the null binding from JetBrains base to enable cmd-2 for agent
+      "cmd-2": "assistant::ToggleFocus"
+    }
+  }
+]

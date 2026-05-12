@@ -1,0 +1,41 @@
+// Agent Layout
+// Left dock:   agent panel (session list on left side, chat on right side)
+// Center:      editor — diffs and files opened by agent appear as tabs here
+// Right dock:  git panel (review changes, see diffs)
+{
+  "project_panel": {
+    "dock": "left",
+    "button": false
+  },
+  "outline_panel": {
+    "dock": "right",
+    "button": false
+  },
+  "collaboration_panel": {
+    "dock": "right",
+    "button": false
+  },
+  "git_panel": {
+    "dock": "right",
+    "file_icons": true,
+    "tree_view": true
+  },
+  "agent": {
+    "dock": "left",
+    "sidebar_side": "left",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "agent_servers": {
+    "cursor": { "type": "registry" },
+    "claude-acp": { "type": "registry" }
+  },
+  "base_keymap": "JetBrains",
+  "ui_font_size": 16,
+  "buffer_font_size": 15,
+  "theme": {
+    "mode": "system",
+    "light": "One Light",
+    "dark": "One Dark"
+  }
+}
